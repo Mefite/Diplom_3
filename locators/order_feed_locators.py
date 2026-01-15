@@ -3,7 +3,7 @@ from selenium.webdriver.common.by import By
 class OrderFeedLocators:
     ORDER_ITEMS = (By.XPATH, "//li[contains(@class, 'OrderHistory_listItem')]")
 
-    ORDER_POPUP = (By.XPATH, "//li[1]//a[1]//div[2]")
+    ORDER_POPUP = ( By.XPATH, './/section[contains(@class, "Modal_modal_opened")]')
 
     TOTAL_ORDERS_COUNT = (By.XPATH, "//p[contains(text(), 'Выполнено за все время:')]/following-sibling::p")
 

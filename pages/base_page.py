@@ -65,6 +65,6 @@ class BasePage:
     def get_current_url(self):
         return self.driver.current_url
 
-    def wait_for_condition(self, condition, timeout=20):
+    #def wait_for_condition(self, condition, timeout=20):
         from selenium.webdriver.support.ui import WebDriverWait
         return WebDriverWait(self.driver, timeout).until(lambda driver: condition())

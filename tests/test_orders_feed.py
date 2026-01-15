@@ -23,7 +23,7 @@ class TestOrderFeed:
         main_page.click_personal_account()
 
         profile_page = ProfilePage(driver)
-        profile_page.click_order_history_link()
+        profile_page.click_order_history()
 
         order_feed_page = OrderFeedPage(driver)
         order_feed_page.get(order_feed_page.base_url + "/feed")
