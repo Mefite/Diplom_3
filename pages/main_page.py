@@ -46,13 +46,6 @@ class MainPage(BasePage):
             return True
         except:
             return False
-        
-    #def is_constructor_visible(self):
-        try:
-            self.wait_for_element_visible(MainPageLocators.CONSTRUCTOR_TITLE, timeout=5)
-            return True
-        except:
-            return False
 
     @allure.step('Получить количество ингридиентов')
     def get_ingredient_counter(self):
